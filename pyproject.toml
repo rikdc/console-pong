@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "pong"
+version = "0.1.0"
+description = "A console-based Tennis/Pong game"
+requires-python = ">=3.9"
+
+[project.scripts]
+pong = "pong.main:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
